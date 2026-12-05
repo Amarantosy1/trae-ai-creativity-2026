@@ -1,8 +1,8 @@
 # 参赛作品目录
 
-收录 440 件作品，按社区标签归入四条赛道。跨赛道作品在所属各节都会列出。
+收录 489 件作品，按社区标签归入四条赛道。跨赛道作品在所属各节都会列出。
 
-收录时间：2026-12-04 15:23（亚洲/上海）。完整说明见 [README.md](README.md)，结构化数据见 [data/entries.json](data/entries.json)。
+收录时间：2026-12-05 14:17（亚洲/上海）。完整说明见 [README.md](README.md)，结构化数据见 [data/entries.json](data/entries.json)。
 
 著作权归原作者所有，请点击原帖查看完整作品。
 
@@ -13,7 +13,141 @@
 
 ## 学习科研
 
-共 209 条（同一作品若跨赛道，会在各赛道重复出现）。
+共 228 条（同一作品若跨赛道，会在各赛道重复出现）。
+
+### 【学习科研】引文对账台——正文与参考文献逐一核对
+
+- 作者：`u3945527166631971` · 发布时间：2026-12-05 10:03:56（北京时间） · 回复 0 · 浏览 9
+- 原帖：https://forum.trae.cn/t/topic/609184
+- 体验：https://gofile.io/d/bbXpVhia
+- 摘要：「引文对账台——正文与参考文献逐一核对」是一款工具，\\引文对账台是一个在浏览器里直接打开的单页工具\\：把正文。公开体验地址：https://gofile.io/d/bbXpVhia。帖内未提供可识别的演示视频链接。
+
+### 机构实验网站
+
+- 作者：`u2116985825795404` · 发布时间：2026-12-05 10:03:44（北京时间） · 回复 0 · 浏览 7
+- 原帖：https://forum.trae.cn/t/topic/609179
+- 体验：https://37nqok6mxj7oa81nu61.traesite.cn/
+- 摘要：「机构实验网站」是一款网站，面向核心用户：机械类大学生——课程学习，用来解决「机构运动只能靠公式和静态图理解」的问题。公开体验地址：https://37nqok6mxj7oa81nu61.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### Wordpack
+
+- 作者：`u895418232744268` · 发布时间：2026-12-05 01:14:26（北京时间） · 回复 0 · 浏览 10
+- 原帖：https://forum.trae.cn/t/topic/609148
+- 体验：http://47.122.106.47:3000
+- 摘要：「Wordpack」是一款游戏，面向四六级、考研等英语学习者，一款游戏化AI背单词网站——把「开卡包」的沉浸式体验引入记单词，撕包。公开体验地址：http://47.122.106.47:3000。帖内未提供可识别的演示视频链接。
+
+### 学分导航：从培养方案到毕业学分诊断工具
+
+- 作者：`u863557070095880` · 发布时间：2026-12-05 01:14:06（北京时间） · 回复 0 · 浏览 11 · （同时报名：校园生活）
+- 原帖：https://forum.trae.cn/t/topic/609139
+- 体验：https://37lbtygfwytbdx6hft5.traesite.cn/
+- 摘要：「学分导航：从培养方案到毕业学分诊断工具」是一款系统/平台，不用注册、不上传文件，打开浏览器就能算清「距离毕业还差多少学分。公开体验地址：https://37lbtygfwytbdx6hft5.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 学习科研｜单摆实验数据复核助手 PendulumLab
+
+- 作者：`u2495208482409480` · 发布时间：2026-12-05 01:14:02（北京时间） · 回复 0 · 浏览 6
+- 原帖：https://forum.trae.cn/t/topic/609138
+- 摘要：「单摆实验数据复核助手 PendulumLab」是一款应用，面向做单摆实验等。帖内未提供可识别的公开体验地址或演示视频链接。
+
+### 学分导航：从培养方案到毕业学分诊断工具
+
+- 作者：`u863557070095880` · 发布时间：2026-12-05 01:14:01（北京时间） · 回复 0 · 浏览 6 · （同时报名：校园生活）
+- 原帖：https://forum.trae.cn/t/topic/609137
+- 体验：https://37lbtygfwytbdx6hft5.traesite.cn/
+- 摘要：「学分导航：从培养方案到毕业学分诊断工具」是一款系统/平台，不用注册、不上传文件，打开浏览器就能算清「距离毕业还差多少学分。公开体验地址：https://37lbtygfwytbdx6hft5.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### ClassNoteApp（课堂笔记） ——课上拍-录-记，课后自动归位的本地笔记  
+
+- 作者：`u4329210982173072` · 发布时间：2026-12-05 01:13:54（北京时间） · 回复 0 · 浏览 9
+- 原帖：https://forum.trae.cn/t/topic/609133
+- 体验：https://37nn9961v7u8wz8joo3.traesite.cn
+- 摘要：「ClassNoteApp（课堂笔记）」是一款系统/平台，<spanlang="EN-US">ClassNoteApp</span等。公开体验地址：https://37nn9961v7u8wz8joo3.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 如何让新时代的学生接收到素质教育
+
+- 作者：`u2302801483157315` · 发布时间：2026-12-05 01:13:38（北京时间） · 回复 0 · 浏览 7
+- 原帖：https://forum.trae.cn/t/topic/609126
+- 摘要：「如何让新时代的学生接收到素质教育」是一款小程序，面向以大学生家教（物理，用来解决“学生找老师、老师找学生”时，双方信息对不上、约完课又没有记录的问题。帖内未提供可识别的公开体验地址或演示视频链接。
+
+### 四六级备考专用在线平台
+
+- 作者：`u218170562458602` · 发布时间：2026-12-05 01:13:29（北京时间） · 回复 0 · 浏览 17
+- 原帖：https://forum.trae.cn/t/topic/609120
+- 体验：https://37njhth8rsnezitxnc2.traesite.cn/dashboard
+- 摘要：「四六级备考专用在线平台」是一款网站，面向有意向考取四六级等级证书，以大学生为主的人群，备考四六级的在线平台。公开体验地址：https://37njhth8rsnezitxnc2.traesite.cn/dashboard。帖内未提供可识别的演示视频链接。
+
+### 【学习科研】大学探索指南——综测、竞赛、科研一站式助手
+
+- 作者：`rosaliewang` · 发布时间：2026-12-05 01:11:42（北京时间） · 回复 0 · 浏览 8
+- 原帖：https://forum.trae.cn/t/topic/609113
+- 体验：https://explorenow.traesite.cn/#research
+- 视频：https://v.douyin.com/2u-W7Lo0DmY/
+- 摘要：「大学探索指南——综测、竞赛、科研一站式助手」是一款网站，面向刚入学、正在安排学习与课外活动的学生——综测，用于帮助学生“理解规则、寻找机会、形成自己的研究问题。公开体验地址：https://explorenow.traesite.cn/#research。演示视频：https://v.douyin.com/2u-W7Lo0DmY/。
+
+### 声研-一个把论文变成博客的网站
+
+- 作者：`u467763040627344` · 发布时间：2026-12-05 01:11:13（北京时间） · 回复 0 · 浏览 12 · （同时报名：校园生活）
+- 原帖：https://forum.trae.cn/t/topic/609104
+- 体验：https://paperadio.traesite.cn/#/
+- 视频：https://www.bilibili.com/video/BV1G9kxznEjr/
+- 摘要：「声研-一个把论文变成博客的网站」是一款网站，一句话定义：声研是一个基于大模型。公开体验地址：https://paperadio.traesite.cn/#/。演示视频：https://www.bilibili.com/video/BV1G9kxznEjr/。
+
+### 学习科研:大学实验室AI安全测试官
+
+- 作者：`u1264895992008873` · 发布时间：2026-12-04 17:32:12（北京时间） · 回复 0 · 浏览 16
+- 原帖：https://forum.trae.cn/t/topic/609025
+- 体验：https://37nagse5dtf71hyadvd.traesite.cn/
+- 视频：https://v.douyin.com/JaCwPbUqvE8/
+- 摘要：「学习科研:大学实验室AI安全测试官」是一款系统/平台，面向高校实验室管理员，###项目必要性：为什么实验室安全值得做成一台设备。公开体验地址：https://37nagse5dtf71hyadvd.traesite.cn/。演示视频：https://v.douyin.com/JaCwPbUqvE8/。
+
+### 苏格拉底式追问助手
+
+- 作者：`u4135729603019098` · 发布时间：2026-12-04 17:32:05（北京时间） · 回复 0 · 浏览 13
+- 原帖：https://forum.trae.cn/t/topic/609024
+- 体验：https://37no2406zu3oiygbkjk.traesite.cn
+- 摘要：「苏格拉底式追问助手」是一款网站，面向学习高数的人，一个ai辅助你做高数题的网站。公开体验地址：https://37no2406zu3oiygbkjk.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 新能源材料与器件概论复习助手
+
+- 作者：`u594184470792855` · 发布时间：2026-12-04 17:32:04（北京时间） · 回复 0 · 浏览 8
+- 原帖：https://forum.trae.cn/t/topic/609023
+- 体验：https://37nng4hy8ny7mhhsr2q.traesite.cn
+- 摘要：「新能源材料与器件概论复习助手」是一款应用，面向材料相关专业修读新能源材料课程的大学生，用来解决《新能源材料与器件概论》课程开卷备考的问题。公开体验地址：https://37nng4hy8ny7mhhsr2q.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 新能源材料与器件课程复习
+
+- 作者：`u594184470792855` · 发布时间：2026-12-04 17:31:57（北京时间） · 回复 0 · 浏览 9
+- 原帖：https://forum.trae.cn/t/topic/609018
+- 体验：https://37nng4hy8ny7mhhsr2q.traesite.cn
+- 摘要：「新能源材料与器件课程复习」是一款作品，新能源材料与器件课程复习。公开体验地址：https://37nng4hy8ny7mhhsr2q.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### Fan-tree
+
+- 作者：`Tomie520` · 发布时间：2026-12-04 16:47:07（北京时间） · 回复 0 · 浏览 12
+- 原帖：https://forum.trae.cn/t/topic/608991
+- 体验：https://37nmauetgv9dctwd823.traesite.cn/
+- 视频：https://v.douyin.com/RW3Nrtk0Hro/
+- 摘要：「Fan-tree」是一款网站，面向林学专业或热爱树木的人，用来解决林学专业学生在，校园认识树木时步骤麻烦的问题。公开体验地址：https://37nmauetgv9dctwd823.traesite.cn/。演示视频：https://v.douyin.com/RW3Nrtk0Hro/。
+
+### LogicVerse逻域plc编程学习软件
+
+- 作者：`u696407567374560` · 发布时间：2026-12-04 16:46:56（北京时间） · 回复 0 · 浏览 12
+- 原帖：https://forum.trae.cn/t/topic/608984
+- 体验：https://share.traecontent.cn/share/17J2IDVUCE_272?enter_from=pc
+- 摘要：「LogicVerse逻域plc编程学习软件」是一款系统/平台，宜宾职业技术学院机电一体化专业。公开体验地址：https://share.traecontent.cn/share/17J2IDVUCE_272?enter_from=pc。帖内未提供可识别的演示视频链接。
+
+###  一个打开就能用的快速排序可视化网页，点一下走一步，代码和高亮同步。
+
+- 作者：`u1665124933318403` · 发布时间：2026-12-04 16:46:46（北京时间） · 回复 0 · 浏览 10
+- 原帖：https://forum.trae.cn/t/topic/608979
+- 体验：https://37no3bgab5zhjjf5wpc.traesite.cn
+- 摘要：「一个打开就能用的快速排序可视化网页，点一下走一步，代码和高亮同步。」是一款可交互网页原型，面向正在学数据结构/算法的学生，纯静态单文件HTML网页，把快速排序的每一步执行过程可视化出来。公开体验地址：https://37no3bgab5zhjjf5wpc.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 学习科研｜数有据：给组会 PPT 的每个数字找到原始证据
+
+- 作者：`u3247302826533752` · 发布时间：2026-12-04 15:35:20（北京时间） · 回复 0 · 浏览 12
+- 原帖：https://forum.trae.cn/t/topic/608939
+- 摘要：「数有据：给组会 PPT 的每个数字找到原始证据」是一款系统/工作台，《数有据》是本地运行的科研汇报核验工具。帖内未提供可识别的公开体验地址或演示视频链接。
 
 ### 学习科研赛道 + 有据 · 文献研究工作台——每句话都能落回原文页码
 
@@ -78,13 +212,13 @@
 - 体验：https://37lfre8g31ujp1py4vv.traesite.cn
 - 摘要：「工科大助手：把 ESP32 真机闭环搬进浏览器的 IoT 调试工作台」是一款AI 硬件或软硬件结合作品，面向做嵌入式 / IoT 课程设计，一个装在浏览器里的工科工作台（PWA网站+ESP32固件基座），把「调硬等。公开体验地址：https://37lfre8g31ujp1py4vv.traesite.cn。帖内未提供可识别的演示视频链接。
 
-### 学习科研 ｜ CircuitMind v2.2：124 kB 浏览器电路实验室——自研 MNA 数模混合求解器，打开链接直接测波形
+### 学习科研 ｜ CircuitMind v2.4：AI 搭电路 × 自研 MNA 物理验真，打开网页即测波形的浏览器电路实验室
 
-- 作者：`u1704719372783996` · 发布时间：2026-12-03 21:43:45（北京时间） · 回复 0 · 浏览 26
+- 作者：`u1704719372783996` · 发布时间：2026-12-03 21:43:45（北京时间） · 回复 0 · 浏览 48
 - 原帖：https://forum.trae.cn/t/topic/608693
 - 体验：https://37lo7y5wv5hmpz6qs38.traesite.cn
-- 视频：https://www.bilibili.com/video/BV1qVkCzrE5b/
-- 摘要：「CircuitMind v2.2」是一款应用，CircuitMind是一个纯前端、零安装。公开体验地址：https://37lo7y5wv5hmpz6qs38.traesite.cn。演示视频：https://www.bilibili.com/video/BV1qVkCzrE5b/。
+- 视频：https://www.bilibili.com/video/BV14HkxzGEhq/
+- 摘要：「CircuitMind v2.4」是一款应用，总结：不依赖ngspice、falstad或任何第三方仿真库，100%纯等。公开体验地址：https://37lo7y5wv5hmpz6qs38.traesite.cn。演示视频：https://www.bilibili.com/video/BV14HkxzGEhq/。
 
 ### 学分雷达：告别漏修延毕焦虑！本地隐私学分自审、退课连锁模拟与智能排课系统，实时的竞赛系统
 
@@ -1522,7 +1656,172 @@
 
 ## 校园生活
 
-共 168 条（同一作品若跨赛道，会在各赛道重复出现）。
+共 191 条（同一作品若跨赛道，会在各赛道重复出现）。
+
+### 校园生活 + 安网哨兵：主机加固与网络设备一体化运维平台
+
+- 作者：`u1344016575900668` · 发布时间：2026-12-05 10:33:08（北京时间） · 回复 1 · 浏览 13
+- 原帖：https://forum.trae.cn/t/topic/609208
+- 体验：https://37ntggzu7u72fjask0g.traesite.cn
+- 摘要：「安网哨兵：主机加固与网络设备一体化运维平台」是一款系统/工作台，面向高校机房，安网哨兵是一套纯离线、本地部署的终端。公开体验地址：https://37ntggzu7u72fjask0g.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 校园生活赛道｜今晚吃什么：南昌 10001 家餐厅多人一键决策助手
+
+- 作者：`u1669477639393312` · 发布时间：2026-12-05 10:04:30（北京时间） · 回复 1 · 浏览 14
+- 原帖：https://forum.trae.cn/t/topic/609194
+- 体验：https://37nf5kjc15uzxm63vgm.traesite.cn/
+- 视频：https://b23.tv/LA80hy2
+- 摘要：「今晚吃什么：南昌 10001 家餐厅多人一键决策助手」是一款网站，面向南昌高校学生，用来解决"聚餐时选店困难、反复纠结、多人意见难统一"的核心问题的问题。公开体验地址：https://37nf5kjc15uzxm63vgm.traesite.cn/。演示视频：https://b23.tv/LA80hy2。
+
+### 大学生自救：把班级群 47 条未读，一键变成待办清单
+
+- 作者：`u3783837327563532` · 发布时间：2026-12-05 10:04:08（北京时间） · 回复 0 · 浏览 12
+- 原帖：https://forum.trae.cn/t/topic/609188
+- 体验：https://37nim3g021vpkrq3m7w.traesite.cn
+- 视频：https://www.bilibili.com/video/BV1vpk1zVE21/
+- 摘要：「大学生自救：把班级群 47 条未读，一键变成待办清单」是一款网站，面向大学生，包括班委、社团干事和普通同学，一个单文件网页工具，把班级群里的长通知拆成「事件卡片+待办清单」。公开体验地址：https://37nim3g021vpkrq3m7w.traesite.cn。演示视频：https://www.bilibili.com/video/BV1vpk1zVE21/。
+
+### 【校园生活】有声有界——把声音问题说成事实
+
+- 作者：`u3945527166631971` · 发布时间：2026-12-05 10:03:53（北京时间） · 回复 0 · 浏览 10
+- 原帖：https://forum.trae.cn/t/topic/609183
+- 体验：https://gofile.io/d/3EOJXW9F
+- 摘要：「有声有界——把声音问题说成事实」是一款工具，\\有声有界是一个在浏览器里直接打开的声音事件记录。公开体验地址：https://gofile.io/d/3EOJXW9F。帖内未提供可识别的演示视频链接。
+
+### 万物置换局 BarterLab｜校园多角置换平台
+
+- 作者：`u1563949698652521` · 发布时间：2026-12-05 10:03:51（北京时间） · 回复 0 · 浏览 14
+- 原帖：https://forum.trae.cn/t/topic/609182
+- 体验：https://37l37jfgz66d8rgl1yu.traesite.cn
+- 摘要：「万物置换局 BarterLab｜校园多角置换平台」是一款系统/平台，参赛赛道：校园生活。公开体验地址：https://37l37jfgz66d8rgl1yu.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 校园生活|青序学时——装下大学生活的方方面面（安卓-web双端）
+
+- 作者：`u1546373669360259` · 发布时间：2026-12-05 10:03:34（北京时间） · 回复 0 · 浏览 11
+- 原帖：https://forum.trae.cn/t/topic/609175
+- 体验：https://web.qxxueshi.cn
+- 摘要：「青序学时——装下大学生活的方方面面（安卓-web双端）」是一款游戏，一个AndroidApp，带Web端，把大学生一天要用到的十几样工具装进等。公开体验地址：https://web.qxxueshi.cn。帖内未提供可识别的演示视频链接。
+
+### 【简历优化小助手】根据岗位信息分析简历弱项，并进行针对性优化，欢迎体验
+
+- 作者：`u51014613605243` · 发布时间：2026-12-05 01:14:18（北京时间） · 回复 0 · 浏览 9
+- 原帖：https://forum.trae.cn/t/topic/609145
+- 体验：https://37mx73oyrsrrhcioo6y.traesite.cn
+- 视频：https://www.douyin.com/video/7714867379407180467
+- 摘要：「根据岗位信息分析简历弱项，并进行针对性优化，欢迎体验」是一款小程序，简历优化助手是一款AI驱动的求职简历优化工具（抖音小程序+WebDemo等。公开体验地址：https://37mx73oyrsrrhcioo6y.traesite.cn。演示视频：https://www.douyin.com/video/7714867379407180467。
+
+### 校园生活 | 林科大七件事 —— 三个公众号，三个 App，一个网页
+
+- 作者：`u902012055614971` · 发布时间：2026-12-05 01:14:14（北京时间） · 回复 0 · 浏览 11
+- 原帖：https://forum.trae.cn/t/topic/609143
+- 体验：https://37nmqpboihdm35ziql6.traesite.cn
+- 视频：https://www.bilibili.com/video/BV1B9kpzXErs/
+- 摘要：「林科大七件事 —— 三个公众号，三个 App，一个网页」是一款网站，面向的在校生，一个单文件网页应用，把校内七件高频事收在一屏里。公开体验地址：https://37nmqpboihdm35ziql6.traesite.cn。演示视频：https://www.bilibili.com/video/BV1B9kpzXErs/。
+
+### 学分导航：从培养方案到毕业学分诊断工具
+
+- 作者：`u863557070095880` · 发布时间：2026-12-05 01:14:06（北京时间） · 回复 0 · 浏览 11 · （同时报名：学习科研）
+- 原帖：https://forum.trae.cn/t/topic/609139
+- 体验：https://37lbtygfwytbdx6hft5.traesite.cn/
+- 摘要：「学分导航：从培养方案到毕业学分诊断工具」是一款系统/平台，不用注册、不上传文件，打开浏览器就能算清「距离毕业还差多少学分。公开体验地址：https://37lbtygfwytbdx6hft5.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 学分导航：从培养方案到毕业学分诊断工具
+
+- 作者：`u863557070095880` · 发布时间：2026-12-05 01:14:01（北京时间） · 回复 0 · 浏览 6 · （同时报名：学习科研）
+- 原帖：https://forum.trae.cn/t/topic/609137
+- 体验：https://37lbtygfwytbdx6hft5.traesite.cn/
+- 摘要：「学分导航：从培养方案到毕业学分诊断工具」是一款系统/平台，不用注册、不上传文件，打开浏览器就能算清「距离毕业还差多少学分。公开体验地址：https://37lbtygfwytbdx6hft5.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 校园网自动认证登录app
+
+- 作者：`u2874598017735920` · 发布时间：2026-12-05 01:13:57（北京时间） · 回复 0 · 浏览 10
+- 原帖：https://forum.trae.cn/t/topic/609135
+- 摘要：「校园网自动认证登录app」是一款应用，面向在校学生-尤其是宿舍台式机或者笔记本（网线用户），一款装在个人电脑上的轻量桌面App（Windows/macOS），开机后等。帖内未提供可识别的公开体验地址或演示视频链接。
+
+### 校园生活赛道｜如果线 · 大学生人生分支模拟器
+
+- 作者：`u1625526645568027` · 发布时间：2026-12-05 01:13:42（北京时间） · 回复 0 · 浏览 9
+- 原帖：https://forum.trae.cn/t/topic/609127
+- 体验：https://37lmuqnq75sq0necd6j.traesite.cn
+- 摘要：「如果线 · 大学生人生分支模拟器」是一款网站，面向核心用户：正在纠结毕业去向的大二、大三学生，一个打开即玩的网页版「大学生人生分支模拟器」：用8个学期。公开体验地址：https://37lmuqnq75sq0necd6j.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 万物置换局 BarterLab｜校园多角置换平台
+
+- 作者：`u1563949698652521` · 发布时间：2026-12-05 01:13:37（北京时间） · 回复 0 · 浏览 11
+- 原帖：https://forum.trae.cn/t/topic/609125
+- 体验：https://37l37jfgz66d8rgl1yu.traesite.cn
+- 摘要：「万物置换局 BarterLab｜校园多角置换平台」是一款系统/平台，参赛赛道：校园生活。公开体验地址：https://37l37jfgz66d8rgl1yu.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 【校园生活】月末生存器：把 800 块过 37 天，做成一张收银小票
+
+- 作者：`u1936666606449220` · 发布时间：2026-12-05 01:13:30（北京时间） · 回复 0 · 浏览 9
+- 原帖：https://forum.trae.cn/t/topic/609121
+- 体验：https://37nohkczif5e1s4gz7i.traesite.cn/
+- 摘要：「月末生存器：把 800 块过 37 天，做成一张收银小票」是一款网站，面向月底靠生活费过日子的学生，一个单文件网页应用，没有后端、不用登录。公开体验地址：https://37nohkczif5e1s4gz7i.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 投投是道 · 校园宿舍回收平台 小程序
+
+- 作者：`u657946186100457` · 发布时间：2026-12-05 01:11:22（北京时间） · 回复 0 · 浏览 15
+- 原帖：https://forum.trae.cn/t/topic/609106
+- 体验：https://37nbzjhkhcl18bssexg.traesite.cn
+- 摘要：「投投是道 · 校园宿舍回收平台 小程序」是一款小程序，「投投是道」是一款面向校园宿舍场景的「回收+激励+公益」小程序，配套学校等。公开体验地址：https://37nbzjhkhcl18bssexg.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 声研-一个把论文变成博客的网站
+
+- 作者：`u467763040627344` · 发布时间：2026-12-05 01:11:13（北京时间） · 回复 0 · 浏览 12 · （同时报名：学习科研）
+- 原帖：https://forum.trae.cn/t/topic/609104
+- 体验：https://paperadio.traesite.cn/#/
+- 视频：https://www.bilibili.com/video/BV1G9kxznEjr/
+- 摘要：「声研-一个把论文变成博客的网站」是一款网站，一句话定义：声研是一个基于大模型。公开体验地址：https://paperadio.traesite.cn/#/。演示视频：https://www.bilibili.com/video/BV1G9kxznEjr/。
+
+### 【校园生活】选课罗盘——把选课从「凑」变成「求解」
+
+- 作者：`u3945527166631971` · 发布时间：2026-12-04 23:14:57（北京时间） · 回复 0 · 浏览 11
+- 原帖：https://forum.trae.cn/t/topic/609091
+- 摘要：「选课罗盘——把选课从「凑」变成「求解」」是一款系统/平台，选课罗盘是一个在浏览器本地运行的选课排课求解器：填入课程。帖内未提供可识别的公开体验地址或演示视频链接。
+
+### 校园生活 + 学期账本：把毕业学分和全班综测算成一本明白账
+
+- 作者：`u4395161306276522` · 发布时间：2026-12-04 20:48:34（北京时间） · 回复 0 · 浏览 15
+- 原帖：https://forum.trae.cn/t/topic/609067
+- 体验：https://niuniu513-ask.github.io/xueqi-zhangben/
+- 摘要：「学期账本：把毕业学分和全班综测算成一本明白账」是一款网站，学期账本是一个纯本地的单文件网页工具：把学校的培养方案、你的成绩单。公开体验地址：https://niuniu513-ask.github.io/xueqi-zhangben/。帖内未提供可识别的演示视频链接。
+
+### 校园生活 + 学期账本：把毕业学分和全班综测算成一本明白账
+
+- 作者：`u4395161306276522` · 发布时间：2026-12-04 20:48:29（北京时间） · 回复 0 · 浏览 10
+- 原帖：https://forum.trae.cn/t/topic/609066
+- 体验：https://niuniu513-ask.github.io/xueqi-zhangben/
+- 摘要：「学期账本：把毕业学分和全班综测算成一本明白账」是一款网站，学期账本是一个纯本地的单文件网页工具：把学校的培养方案、你的成绩单。公开体验地址：https://niuniu513-ask.github.io/xueqi-zhangben/。帖内未提供可识别的演示视频链接。
+
+### 自习雷达帮助你找到座位
+
+- 作者：`u2429279957687319` · 发布时间：2026-12-04 16:47:31（北京时间） · 回复 0 · 浏览 15
+- 原帖：https://forum.trae.cn/t/topic/609001
+- 体验：https://37nnm3hgfwj1k3wmhvs.traesite.cn
+- 摘要：「自习雷达帮助你找到座位」是一款小程序，面向核心用户是高校里需要长时间自习的学生，用来解决校园自习空间信息不透明、找座靠碰运气的问题。公开体验地址：https://37nnm3hgfwj1k3wmhvs.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 一名大一新生利用 Trae 零代码开发了一款‘校园空教室速查’网页，用红绿灯和楼层地图帮大学生像找停车位一样快速锁定能上自习的空教室。
+
+- 作者：`u1665124933318403` · 发布时间：2026-12-04 16:47:24（北京时间） · 回复 0 · 浏览 14
+- 原帖：https://forum.trae.cn/t/topic/608995
+- 体验：https://37nnqij78az20tx3l8n.traesite.cn
+- 摘要：「一名大一新生利用 Trae 零代码开发了一款‘校园空教室速查’网页，用红」是一款可交互网页原型，·是什么：一款“校园空教室速查”网页（纯前端单文件应用），核心解决大学生等。公开体验地址：https://37nnqij78az20tx3l8n.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 校园生活 | FIRSTSHIFT · 实习与兼职机会风险核验平台
+
+- 作者：`u103804775443420` · 发布时间：2026-12-04 16:47:22（北京时间） · 回复 0 · 浏览 17
+- 原帖：https://forum.trae.cn/t/topic/608994
+- 体验：https://37n3bqna3l2jzzvzapv.traesite.cn/#/dashboard
+- 视频：https://v.douyin.com/HRzhVkwOZ-0/
+- 摘要：「FIRSTSHIFT · 实习与兼职机会风险核验平台」是一款系统/工作台，###2.1FIRSTSHIFT是什么？。公开体验地址：https://37n3bqna3l2jzzvzapv.traesite.cn/#/dashboard。演示视频：https://v.douyin.com/HRzhVkwOZ-0/。
+
+### AI篮球经理
+
+- 作者：`u2798689745375564` · 发布时间：2026-12-04 15:35:17（北京时间） · 回复 0 · 浏览 16
+- 原帖：https://forum.trae.cn/t/topic/608938
+- 体验：https://37nex3wpk3alzo1pf7h.traesite.cn
+- 摘要：「AI篮球经理」是一款游戏，面向篮球迷、NBA 2K 经理模式玩家，Web应用（React+Vite前端，Node.js+Express后端等。公开体验地址：https://37nex3wpk3alzo1pf7h.traesite.cn。帖内未提供可识别的演示视频链接。
 
 ### 校园生活赛道｜PeerCall 网页端到端视频通话工具
 
@@ -2730,7 +3029,72 @@
 
 ## 社会公益
 
-共 115 条（同一作品若跨赛道，会在各赛道重复出现）。
+共 124 条（同一作品若跨赛道，会在各赛道重复出现）。
+
+### 社会公益2｜食安镜 · 网购食品店铺风险档案
+
+- 作者：`u3718990720934441` · 发布时间：2026-12-05 12:58:10（北京时间） · 回复 0 · 浏览 6
+- 原帖：https://forum.trae.cn/t/topic/609241
+- 体验：https://37muerjey5bfrgxltnj.traesite.cn/
+- 摘要：「社会公益2｜食安镜 · 网购食品店铺风险档案」是一款网站，面向在直播间、电商平台下单前的普通消费者，一个打开就能用的网页工具。公开体验地址：https://37muerjey5bfrgxltnj.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 社会公益｜这格什么意思？
+
+- 作者：`唯有一剑` · 发布时间：2026-12-05 11:11:08（北京时间） · 回复 0 · 浏览 10
+- 原帖：https://forum.trae.cn/t/topic/609215
+- 体验：https://37ntip150486dxmo43j.traesite.cn
+- 摘要：「这格什么意思？」是一款网站，「这格什么意思？」是一个面向志愿者排班场景的离线单文件网页工具：把“只靠等。公开体验地址：https://37ntip150486dxmo43j.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 社会公益 | 动愈——别让一次崴脚，拖成一场手术
+
+- 作者：`u525993990174387` · 发布时间：2026-12-05 10:04:28（北京时间） · 回复 1 · 浏览 16
+- 原帖：https://forum.trae.cn/t/topic/609193
+- 视频：https://www.bilibili.com/video/BV1F9kszaEST/
+- 摘要：「动愈——别让一次崴脚，拖成一场手术」是一款应用，面向崴脚、扭伤，用来解决是每个受伤的人都会遇到的三连问：该不该去医院？现在能做什么？什么时候能的问题。演示视频：https://www.bilibili.com/video/BV1F9kszaEST/。帖内未提供可公开访问的在线体验链接。
+
+### 指尖练习场——奶奶说 “我学不会”，于是我做了个练手的地方
+
+- 作者：`u1383648629369267` · 发布时间：2026-12-05 10:04:20（北京时间） · 回复 0 · 浏览 14
+- 原帖：https://forum.trae.cn/t/topic/609190
+- 体验：https://37nhbkx1esmw9rg2gom.traesite.cn
+- 视频：https://xhslink.cn/o/9RYCkz8aCah%EF%BC%88%E5%B0%8F%E7%BA%A2%E4%B9%A6%E7%AC%94%E8%AE%B0%E3%80%8A%E5%A5%B6%E5%A5%B6%E8%AF%B4%E2%80%9C%E6%88%91%E5%AD%A6%E4%B8%8D%E4%BC%9A%E2%80%9D%EF%BC%8C%E4%BA%8E%E6%98%AF%E6%88%91%E5%81%9A%E4%BA%86%E4%B8%AA%E7%BB%83%E6%89%8B%E7%9A%84%E5%9C%B0%E6%96%B9%E3%80%8B%EF%BC%8C%E5%85%AC%E5%BC%80%E5%8F%AF%E8%AE%BF%E9%97%AE%EF%BC%89
+- 摘要：「指尖练习场——奶奶说 “我学不会”，于是我做了个练手的地方」是一款应用，用于练手的假手机，它不是要下载的App。公开体验地址：https://37nhbkx1esmw9rg2gom.traesite.cn。演示视频：https://xhslink.cn/o/9RYCkz8aCah%EF%BC%88%E5%B0%8F%E7%BA%A2%E4%B9%A6%E7%AC%94%E8%AE%B0%E3%80%8A%E5%A5%B6%E5%A5%B6%E8%AF%B4%E2%80%9C%E6%88%91%E5%AD%A6%E4%B8%8D%E4%BC%9A%E2%80%9D%EF%BC%8C%E4%BA%8E%E6%98%AF%E6%88%91%E5%81%9A%E4%BA%86%E4%B8%AA%E7%BB%83%E6%89%8B%E7%9A%84%E5%9C%B0%E6%96%B9%E3%80%8B%EF%BC%8C%E5%85%AC%E5%BC%80%E5%8F%AF%E8%AE%BF%E9%97%AE%EF%BC%89。
+
+### 社会公益｜暖窝 WarmNest：把流浪动物的领养做成一条能对账的闭环
+
+- 作者：`u350060913637242` · 发布时间：2026-12-05 01:13:27（北京时间） · 回复 0 · 浏览 6
+- 原帖：https://forum.trae.cn/t/topic/609119
+- 体验：https://37no5bk41qz8xbsf1wy.traesite.cn/
+- 摘要：「暖窝 WarmNest：把流浪动物的领养做成一条能对账的闭环」是一款应用，用来解决核心问题不是"看不到领养信息"的问题。公开体验地址：https://37no5bk41qz8xbsf1wy.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 【社会公益】安心行（AnxinXing）：用空间智能把“天桥台阶”挡在出门之前
+
+- 作者：`u385264270190336` · 发布时间：2026-12-05 01:11:37（北京时间） · 回复 0 · 浏览 6
+- 原帖：https://forum.trae.cn/t/topic/609111
+- 体验：https://37nisl8zj6zmstt59xn.traesite.cn
+- 视频：https://www.bilibili.com/video/BV1Rwk2z1EqQ/
+- 摘要：「安心行（AnxinXing）：用空间智能把“天桥台阶”挡在出门之前」是一款应用，安心行（AnxinXing）是一款面向腿脚不便长辈、轮椅使用者。公开体验地址：https://37nisl8zj6zmstt59xn.traesite.cn。演示视频：https://www.bilibili.com/video/BV1Rwk2z1EqQ/。
+
+### 社会公益|社区公益站app
+
+- 作者：`u59819154482260` · 发布时间：2026-12-04 17:32:03（北京时间） · 回复 0 · 浏览 9
+- 原帖：https://forum.trae.cn/t/topic/609022
+- 体验：https://37n7pcgzvc91ku768uh.traesite.cn/
+- 摘要：「社区公益站app」是一款小程序，用来解决闲置物资无偿流转、公益帮扶信息不对称的问题。公开体验地址：https://37n7pcgzvc91ku768uh.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 社会公益｜电池热失控演示：5 分钟，亲手看清一颗电池是怎么烧起来的
+
+- 作者：`用户4196` · 发布时间：2026-12-04 16:47:29（北京时间） · 回复 0 · 浏览 16
+- 原帖：https://forum.trae.cn/t/topic/608999
+- 体验：https://37nnm1it2logc814ins.traesite.cn
+- 摘要：「电池热失控演示：5 分钟，亲手看清一颗电池是怎么烧起来的」是一款工具，一个单页3D交互网页。公开体验地址：https://37nnm1it2logc814ins.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 【社会公益】 众目｜一张通知，三种眼睛——AI 公共信息三视角无障碍透视镜
+
+- 作者：`11苓` · 发布时间：2026-12-04 16:46:53（北京时间） · 回复 2 · 浏览 30
+- 原帖：https://forum.trae.cn/t/topic/608983
+- 体验：https://37nb4220ih7mjq0854i.traesite.cn/
+- 摘要：「众目｜一张通知，三种眼睛——AI 公共信息三视角无障碍透视镜」是一款网站，面向分三类：，一款移动端优先的Web应用（Next.js15+DeepSeek视觉模型等。公开体验地址：https://37nb4220ih7mjq0854i.traesite.cn/。帖内未提供可识别的演示视频链接。
 
 ### 一个无穿戴自然手语实时翻译工具
 
@@ -3571,7 +3935,15 @@
 
 ## AI 硬件
 
-共 21 条（同一作品若跨赛道，会在各赛道重复出现）。
+共 22 条（同一作品若跨赛道，会在各赛道重复出现）。
+
+### AI Audio-Visualizer：纯软件解析的沉浸式音乐律动系统
+
+- 作者：`u2394069123488663` · 发布时间：2026-12-05 10:04:22（北京时间） · 回复 0 · 浏览 15
+- 原帖：https://forum.trae.cn/t/topic/609191
+- 体验：https://share.traecontent.cn/share/CXDY726_05P_85?enter_from=pc
+- 视频：https://v.douyin.com/PfyLuQxzuh4/
+- 摘要：「AI Audio-Visualizer：纯软件解析的沉浸式音乐律动系统」是一款AI 硬件或软硬件结合作品，面向喜欢在宿舍搞氛围感的大学生，一个“网页端音频解析+51单片机”的软硬结合互动系统。公开体验地址：https://share.traecontent.cn/share/CXDY726_05P_85?enter_from=pc。演示视频：https://v.douyin.com/PfyLuQxzuh4/。
 
 ### AI 硬件＋学习科研｜工科大助手：把 ESP32 真机闭环搬进浏览器的 IoT 调试工作台
 
