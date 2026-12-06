@@ -1,8 +1,8 @@
 # 参赛作品目录
 
-收录 489 件作品，按社区标签归入四条赛道。跨赛道作品在所属各节都会列出。
+收录 522 件作品，按社区标签归入四条赛道。跨赛道作品在所属各节都会列出。
 
-收录时间：2026-12-05 14:17（亚洲/上海）。完整说明见 [README.md](README.md)，结构化数据见 [data/entries.json](data/entries.json)。
+收录时间：2026-12-06 08:07（亚洲/上海）。完整说明见 [README.md](README.md)，结构化数据见 [data/entries.json](data/entries.json)。
 
 著作权归原作者所有，请点击原帖查看完整作品。
 
@@ -13,7 +13,73 @@
 
 ## 学习科研
 
-共 228 条（同一作品若跨赛道，会在各赛道重复出现）。
+共 237 条（同一作品若跨赛道，会在各赛道重复出现）。
+
+### 学习科研｜白箱 WhiteBox · 数学建模算法图鉴
+
+- 作者：`zws` · 发布时间：2026-12-06 02:31:44（北京时间） · 回复 0 · 浏览 8
+- 原帖：https://forum.trae.cn/t/topic/609432
+- 体验：https://37mxh1655a5c844nl1s.traesite.cn
+- 视频：https://v.douyin.com/1eqws1t-6bs/
+- 摘要：「白箱 WhiteBox · 数学建模算法图鉴」是一款网站，白箱是一个纯浏览器运行的「数学建模算法图鉴」网站：25个常用算法，每一个等。公开体验地址：https://37mxh1655a5c844nl1s.traesite.cn。演示视频：https://v.douyin.com/1eqws1t-6bs/。
+
+### 破绽。你最好的错题本
+
+- 作者：`u1136261488200491` · 发布时间：2026-12-06 02:31:36（北京时间） · 回复 0 · 浏览 4
+- 原帖：https://forum.trae.cn/t/topic/609426
+- 体验：https://37ngiq152btlvtdcd1k.traesite.cn/
+- 摘要：「破绽。你最好的错题本」是一款本地运行的网页原型，把错题复盘做成案件档案，归纳错因和薄弱点，并按遗忘曲线提醒重查。公开体验地址：https://37ngiq152btlvtdcd1k.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 【学习科研】3D电梯仿真交互模型——带你直观认识电梯
+
+- 作者：`u4044456448233843` · 发布时间：2026-12-06 02:31:23（北京时间） · 回复 0 · 浏览 4
+- 原帖：https://forum.trae.cn/t/topic/609420
+- 体验：https://37nnbqw8jtfxtx2rf5k.traesite.cn/
+- 摘要：「3D电梯仿真交互模型——带你直观认识电梯」是一款作品。公开体验地址：https://37nnbqw8jtfxtx2rf5k.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 裁决卡 · 文献冲突裁决工作台｜学习科研
+
+- 作者：`抱抱大鹅` · 发布时间：2026-12-06 02:30:42（北京时间） · 回复 0 · 浏览 5
+- 原帖：https://forum.trae.cn/t/topic/609410
+- 体验：https://37n8fp18wnzb07xsx4z.traesite.cn
+- 摘要：「裁决卡 · 文献冲突裁决工作台｜学习科研」是一款游戏，本地优先的网页应用，不找论文不写综述，只裁决几篇结论相反的论文谁对。公开体验地址：https://37n8fp18wnzb07xsx4z.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 学习科研｜DevToolbox：把 36 件学习工具收进一个工作台
+
+- 作者：`u151074639192560` · 发布时间：2026-12-06 02:30:30（北京时间） · 回复 0 · 浏览 5
+- 原帖：https://forum.trae.cn/t/topic/609405
+- 体验：https://shunhuizhang.github.io/devtoolbox/
+- 视频：https://www.douyin.com/video/7715816050987067065
+- 摘要：「DevToolbox：把 36 件学习工具收进一个工作台」是一款系统/工作台，写论文、做实验、备考，都在一个工作台。公开体验地址：https://shunhuizhang.github.io/devtoolbox/。演示视频：https://www.douyin.com/video/7715816050987067065。
+
+### 学境 StudyWorld
+
+- 作者：`u2725065458452308` · 发布时间：2026-12-06 02:29:57（北京时间） · 回复 0 · 浏览 2
+- 原帖：https://forum.trae.cn/t/topic/609388
+- 体验：https://37nx2yq0e43dkgev4hq.traesite.cn/
+- 摘要：「学境 StudyWorld」是一款游戏，面向大学生、尤其是计算机网络，学境StudyWorld是一个把教材、课件和讲义转化为可探索、可闯关。公开体验地址：https://37nx2yq0e43dkgev4hq.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 学习科研｜美花·科研数据分析工作台
+
+- 作者：`u1264854830679859` · 发布时间：2026-12-05 18:34:49（北京时间） · 回复 0 · 浏览 11
+- 原帖：https://forum.trae.cn/t/topic/609314
+- 体验：https://37nurchifzi1kwoxgzm.traesite.cn
+- 摘要：「美花·科研数据分析工作台」是一款系统/工作台，面向做课程论文、大创、毕业设计的本科生和研究生，一个纯网页的科研数据分析工作台。公开体验地址：https://37nurchifzi1kwoxgzm.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 一个帮助大学生进行竞赛决策的网站——赛点
+
+- 作者：`u3207732007801824` · 发布时间：2026-12-05 18:34:37（北京时间） · 回复 0 · 浏览 16
+- 原帖：https://forum.trae.cn/t/topic/609308
+- 体验：https://saidian.traesite.cn/
+- 视频：https://v.douyin.com/n-XZji8JaNU/
+- 摘要：「一个帮助大学生进行竞赛决策的网站——赛点」是一款网站，别人告诉你有什么比赛，赛点告诉你这场值不值得你现在打。公开体验地址：https://saidian.traesite.cn/。演示视频：https://v.douyin.com/n-XZji8JaNU/。
+
+### Study Quest 3D 是一款在浏览器里直接打开、无需安装的 3D 开放世界职业体验游戏：玩家选一个互联网岗位，走进海滨城市接委托、和 NPC 对话、答题交付，用一局游戏完成一次低成本的“试岗”。
+
+- 作者：`u1620011931930729` · 发布时间：2026-12-05 18:16:54（北京时间） · 回复 0 · 浏览 10 · （同时报名：校园生活）
+- 原帖：https://forum.trae.cn/t/topic/609303
+- 体验：https://37lfzrcc8pmdg2fvahp.traesite.cn
+- 摘要：「Study Quest 3D 是一款在浏览器里直接打开、无需安装的 3D」是一款游戏，面向核心用户：在校大学生，StudyQuest3D是一款在浏览器里直接打开。公开体验地址：https://37lfzrcc8pmdg2fvahp.traesite.cn。帖内未提供可识别的演示视频链接。
 
 ### 【学习科研】引文对账台——正文与参考文献逐一核对
 
@@ -1656,7 +1722,137 @@
 
 ## 校园生活
 
-共 191 条（同一作品若跨赛道，会在各赛道重复出现）。
+共 209 条（同一作品若跨赛道，会在各赛道重复出现）。
+
+### 我开发了一个校园事务集合网站，新手多多支持啊
+
+- 作者：`u1430899285561530` · 发布时间：2026-12-06 02:31:43（北京时间） · 回复 0 · 浏览 7
+- 原帖：https://forum.trae.cn/t/topic/609431
+- 体验：https://37nvwrb5rp65tjhuds4.traesite.cn
+- 视频：https://www.bilibili.com/video/BV1NJkYzoER5
+- 摘要：「我开发了一个校园事务集合网站，新手多多支持啊」是一款网站，面向核心用户：在校大学生——跨校区通勤的学生，校园百事通」是一个可快速接入全国各高校的校园综合服务Web平台：通用模块等。公开体验地址：https://37nvwrb5rp65tjhuds4.traesite.cn。演示视频：https://www.bilibili.com/video/BV1NJkYzoER5。
+
+### 【校园生活】Wortspiel：把德语单词玩成麻将、填字、猜词的学习游戏合集
+
+- 作者：`u3915805280449468` · 发布时间：2026-12-06 02:31:38（北京时间） · 回复 0 · 浏览 7
+- 原帖：https://forum.trae.cn/t/topic/609427
+- 体验：https://37nbj3t2yl56ai5j90w.traesite.cn
+- 摘要：「Wortspiel：把德语单词玩成麻将、填字、猜词的学习游戏合集」是一款游戏，面向备考德福/歌德证书的德语学习者，Wortspiel是一个网页+安卓App的德语单词学习游戏合集——用填空等。公开体验地址：https://37nbj3t2yl56ai5j90w.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 校园生活 + 《噬菌者》——微生物题材肉鸽生存射击游戏
+
+- 作者：`u2170889746253003` · 发布时间：2026-12-06 02:31:21（北京时间） · 回复 0 · 浏览 6
+- 原帖：https://forum.trae.cn/t/topic/609419
+- 体验：https://37n9ftpm8pq3rjven0s.traesite.cn
+- 视频：https://www.bilibili.com/video/BV1igCwz4E1v/
+- 摘要：「《噬菌者》——微生物题材肉鸽生存射击游戏」是一款游戏，《噬菌者》是一款网页+安卓双端的肉鸽（Roguelike）生存射击游戏。公开体验地址：https://37n9ftpm8pq3rjven0s.traesite.cn。演示视频：https://www.bilibili.com/video/BV1igCwz4E1v/。
+
+### 什么！！！上个大学要下这么多软件？？？
+
+- 作者：`u3754170439697299` · 发布时间：2026-12-06 02:31:19（北京时间） · 回复 0 · 浏览 6
+- 原帖：https://forum.trae.cn/t/topic/609418
+- 体验：https://37nxb1h7dfxjrab7hb8.traesite.cn/
+- 摘要：「什么！！！上个大学要下这么多软件？？？」是一款微信小程序，用众包方式展示校园里现在的人流、空教室、课程评价和匿名求助，让常用校园信息集中在一处。公开体验地址：https://37nxb1h7dfxjrab7hb8.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 一款课堂社恐破冰神器，难道飞升不是骗局？
+
+- 作者：`u2046614264878953` · 发布时间：2026-12-06 02:30:49（北京时间） · 回复 0 · 浏览 7
+- 原帖：https://forum.trae.cn/t/topic/609414
+- 体验：https://37m7mwd6xp87aprqvpw.traesite.cn
+- 视频：https://v.douyin.com/HsEKhLkrK9U/
+- 摘要：「一款课堂社恐破冰神器，难道飞升不是骗局？」是一款系统/平台，面向· 核心用户：大学生（尤其是社恐/内向型学生）与授课教师，用来解决大学课堂“提问社恐、低头走神、课后陌生人”的三大的问题。公开体验地址：https://37m7mwd6xp87aprqvpw.traesite.cn。演示视频：https://v.douyin.com/HsEKhLkrK9U/。
+
+### 校园生活｜国家推演：给一个 seed，看 64 个国家自己走完 40 年
+
+- 作者：`张亮` · 发布时间：2026-12-06 02:30:26（北京时间） · 回复 0 · 浏览 5
+- 原帖：https://forum.trae.cn/t/topic/609402
+- 体验：https://37nwbdak85v8dk5jmh1.traesite.cn/play.html
+- 视频：https://www.bilibili.com/video/BV1z1CwzaEtC
+- 摘要：「国家推演：给一个 seed，看 64 个国家自己走完 40 年」是一款互动叙事/视觉小说，面向想把宏观政策，用于对照“如果你执政会怎样”。公开体验地址：https://37nwbdak85v8dk5jmh1.traesite.cn/play.html。演示视频：https://www.bilibili.com/video/BV1z1CwzaEtC。
+
+### 摊位传送门：点一下摊位照片，就知道这件商品还有没有
+
+- 作者：`u1475990846184825` · 发布时间：2026-12-06 02:30:21（北京时间） · 回复 0 · 浏览 5
+- 原帖：https://forum.trae.cn/t/topic/609399
+- 摘要：「摊位传送门：点一下摊位照片，就知道这件商品还有没有」是一款可交互网页原型，我专业是计算机科学与技术。帖内未提供可识别的公开体验地址或演示视频链接。
+
+### 校园生活｜烽火汉末
+
+- 作者：`u2798674969630988` · 发布时间：2026-12-06 02:30:17（北京时间） · 回复 0 · 浏览 4
+- 原帖：https://forum.trae.cn/t/topic/609397
+- 体验：https://37nwbbtxir0wszu9acq.traesite.cn/
+- 摘要：「烽火汉末」是一款游戏，面向喜欢三国历史，一款可在浏览器直接打开的三国题材单机策略游戏。公开体验地址：https://37nwbbtxir0wszu9acq.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 社会公益｜猫务所：给校园流浪猫做一份能一起写的台账
+
+- 作者：`用户65611` · 发布时间：2026-12-06 02:30:14（北京时间） · 回复 0 · 浏览 3 · （同时报名：社会公益）
+- 原帖：https://forum.trae.cn/t/topic/609395
+- 体验：https://37n4ex6xb5koy1j7s02.traesite.cn/
+- 摘要：「猫务所：给校园流浪猫做一份能一起写的台账」是一款作品，作品名称：猫务所·校园流浪猫救助台账。公开体验地址：https://37n4ex6xb5koy1j7s02.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 收到，生活收到，学习收到，收到收到........
+
+- 作者：`u1106529961405107` · 发布时间：2026-12-06 02:30:06（北京时间） · 回复 0 · 浏览 5
+- 原帖：https://forum.trae.cn/t/topic/609393
+- 体验：https://share.traecontent.cn/artifact/MCP5WTBH-XUV1E
+- 摘要：「收到，生活收到，学习收到，收到收到........」是一款应用，面向每天被年级群、社团群、教务通知轰炸的在校大学生，「收到」是一款面向大学生的校园通知行动助手——粘贴一段群通知，自动拆出截等。公开体验地址：https://share.traecontent.cn/artifact/MCP5WTBH-XUV1E。帖内未提供可识别的演示视频链接。
+
+### 本作品以孟菲斯风格实现纯前端校园生活记录网页，讨论围绕风格与可读性的平衡、localStorage 图片存储的容量瓶颈、无后端方案的取舍、功能扩展优先级四个核心问题展开。
+
+- 作者：`u1665124933318403` · 发布时间：2026-12-05 18:35:03（北京时间） · 回复 0 · 浏览 23
+- 原帖：https://forum.trae.cn/t/topic/609320
+- 体验：https://37notbg8ueu9siw4yn7.traesite.cn
+- 摘要：「本作品以孟菲斯风格实现纯前端校园生活记录网页，讨论围绕风格与可读性的平衡」是一款网站，校园生活收集册是一个孟菲斯风格的个人校园生活记录网页。公开体验地址：https://37notbg8ueu9siw4yn7.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 学习生活助手
+
+- 作者：`u3823453896705139` · 发布时间：2026-12-05 18:35:01（北京时间） · 回复 0 · 浏览 10
+- 原帖：https://forum.trae.cn/t/topic/609319
+- 体验：https://37npuys014vbeex2fvb.traesite.cn
+- 摘要：「学习生活助手」是一款应用。公开体验地址：https://37npuys014vbeex2fvb.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 星火来打卡 红色研学小程序
+
+- 作者：`u2235752896008412` · 发布时间：2026-12-05 18:34:45（北京时间） · 回复 0 · 浏览 10 · （同时报名：社会公益）
+- 原帖：https://forum.trae.cn/t/topic/609312
+- 体验：https://37nv1rzr9leallvktbc.traesite.cn
+- 摘要：「星火来打卡 红色研学小程序」是一款小程序，面向高校团学，用来解决两个问题：学生到过现场却说不清学到了什么的问题。公开体验地址：https://37nv1rzr9leallvktbc.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 校园生活｜纸壳课表
+
+- 作者：`u3648657324784163` · 发布时间：2026-12-05 18:34:42（北京时间） · 回复 0 · 浏览 10
+- 原帖：https://forum.trae.cn/t/topic/609311
+- 体验：https://zkercoursetable.traesite.cn
+- 摘要：「纸壳课表」是一款网站，核心用户：课程多、实验课多、经常临时调课的大学生。公开体验地址：https://zkercoursetable.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 校园生活+未定稿：AI 人生决策排练场
+
+- 作者：`u2162091993859024` · 发布时间：2026-12-05 18:34:38（北京时间） · 回复 0 · 浏览 12
+- 原帖：https://forum.trae.cn/t/topic/609309
+- 体验：https://weidinggao.onrender.com/?demo=1
+- 摘要：「未定稿：AI 人生决策排练场」是一款作品，面向正在转专业，《未定稿》是一个面向大学生的AI人生决策排练场。公开体验地址：https://weidinggao.onrender.com/?demo=1。帖内未提供可识别的演示视频链接。
+
+### Study Quest 3D 是一款在浏览器里直接打开、无需安装的 3D 开放世界职业体验游戏：玩家选一个互联网岗位，走进海滨城市接委托、和 NPC 对话、答题交付，用一局游戏完成一次低成本的“试岗”。
+
+- 作者：`u1620011931930729` · 发布时间：2026-12-05 18:16:54（北京时间） · 回复 0 · 浏览 10 · （同时报名：学习科研）
+- 原帖：https://forum.trae.cn/t/topic/609303
+- 体验：https://37lfzrcc8pmdg2fvahp.traesite.cn
+- 摘要：「Study Quest 3D 是一款在浏览器里直接打开、无需安装的 3D」是一款游戏，面向核心用户：在校大学生，StudyQuest3D是一款在浏览器里直接打开。公开体验地址：https://37lfzrcc8pmdg2fvahp.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 一个面向应届毕业生、把 offer 税前薪资拆解为实际到手收入的推演网站。
+
+- 作者：`u2279761922757163` · 发布时间：2026-12-05 18:16:03（北京时间） · 回复 0 · 浏览 9
+- 原帖：https://forum.trae.cn/t/topic/609295
+- 体验：https://37nogdcxl0arim23miw.traesite.cn/
+- 摘要：「一个面向应届毕业生、把 offer 税前薪资拆解为实际到手收入的推演网站」是一款网站，面向主场景：手里有 1 个或多个 offer，「工资去哪了」是一个面向应届毕业生的到手推演器：把offer上那个税前数等。公开体验地址：https://37nogdcxl0arim23miw.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 《漫画世界》走进3D漫画里，随心创造属于自己的漫画
+
+- 作者：`u2468823677277002` · 发布时间：2026-12-05 14:18:13（北京时间） · 回复 0 · 浏览 20
+- 原帖：https://forum.trae.cn/t/topic/609266
+- 体验：https://37nu1ljyw2r860j8kqi.traesite.cn
+- 视频：https://v.douyin.com/j7-avrSpnL0/
+- 摘要：「《漫画世界》走进3D漫画里，随心创造属于自己的漫画」是一款小程序，面向1.喜欢日系街景、漫画，但不会画画的年轻人，《漫画世界/MANGAWORLD》是一个打开即玩的3D漫画风互动网页，单等。公开体验地址：https://37nu1ljyw2r860j8kqi.traesite.cn。演示视频：https://v.douyin.com/j7-avrSpnL0/。
 
 ### 校园生活 + 安网哨兵：主机加固与网络设备一体化运维平台
 
@@ -3029,7 +3225,67 @@
 
 ## 社会公益
 
-共 124 条（同一作品若跨赛道，会在各赛道重复出现）。
+共 132 条（同一作品若跨赛道，会在各赛道重复出现）。
+
+### 通过Trae实现我理想的冥想APP_Still
+
+- 作者：`u3877331461742675` · 发布时间：2026-12-06 02:30:16（北京时间） · 回复 0 · 浏览 5
+- 原帖：https://forum.trae.cn/t/topic/609396
+- 体验：https://37ky92tyb9g0i9ta1bo.traesite.cn/
+- 视频：https://www.bilibili.com/video/BV1FtkYzHE17
+- 摘要：「通过Trae实现我理想的冥想APP_Still」是一款应用，![still-promo|690x388](upload://yJ3n等。公开体验地址：https://37ky92tyb9g0i9ta1bo.traesite.cn/。演示视频：https://www.bilibili.com/video/BV1FtkYzHE17。
+
+### 社会公益｜猫务所：给校园流浪猫做一份能一起写的台账
+
+- 作者：`用户65611` · 发布时间：2026-12-06 02:30:14（北京时间） · 回复 0 · 浏览 3 · （同时报名：校园生活）
+- 原帖：https://forum.trae.cn/t/topic/609395
+- 体验：https://37n4ex6xb5koy1j7s02.traesite.cn/
+- 摘要：「猫务所：给校园流浪猫做一份能一起写的台账」是一款作品，作品名称：猫务所·校园流浪猫救助台账。公开体验地址：https://37n4ex6xb5koy1j7s02.traesite.cn/。帖内未提供可识别的演示视频链接。
+
+### 用 Trae 设计并迭代一个社区养老站点轻量运营工具，从需求分析、PRD 生成到压力测试，最终收敛出 V0.1 最小闭环范围。
+
+- 作者：`u1665124933318403` · 发布时间：2026-12-05 18:34:59（北京时间） · 回复 0 · 浏览 16
+- 原帖：https://forum.trae.cn/t/topic/609318
+- 体验：https://37ntfnspsmh45jdamm5.traesite.cn
+- 摘要：「用 Trae 设计并迭代一个社区养老站点轻量运营工具，从需求分析、PRD」是一款网站，社区养老站点轻量运营工具，面向社区养老站点的站长与护理员。公开体验地址：https://37ntfnspsmh45jdamm5.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 星火来打卡 红色研学小程序
+
+- 作者：`u2235752896008412` · 发布时间：2026-12-05 18:34:45（北京时间） · 回复 0 · 浏览 10 · （同时报名：校园生活）
+- 原帖：https://forum.trae.cn/t/topic/609312
+- 体验：https://37nv1rzr9leallvktbc.traesite.cn
+- 摘要：「星火来打卡 红色研学小程序」是一款小程序，面向高校团学，用来解决两个问题：学生到过现场却说不清学到了什么的问题。公开体验地址：https://37nv1rzr9leallvktbc.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 以“信用+先行赔付”的独立第三方机制，为旅游消费纠纷提供极速预赔付与商家信用沉淀，不做又一个OTA交易平台。
+
+- 作者：`u1665124933318403` · 发布时间：2026-12-05 18:16:31（北京时间） · 回复 0 · 浏览 8
+- 原帖：https://forum.trae.cn/t/topic/609300
+- 体验：https://37nutz85f60rnjvjair.traesite.cn
+- 摘要：「以“信用+先行赔付”的独立第三方机制，为旅游消费纠纷提供极速预赔付与商家」是一款网站，用“信用+先行赔付”重建消费信任，而不是做又一个交易平台。公开体验地址：https://37nutz85f60rnjvjair.traesite.cn。帖内未提供可识别的演示视频链接。
+
+### 面向老人认知障碍人群的药品说明书速读与用药辅助
+
+- 作者：`u3367136793470554` · 发布时间：2026-12-05 18:16:17（北京时间） · 回复 0 · 浏览 14
+- 原帖：https://forum.trae.cn/t/topic/609297
+- 体验：https://37nbaak798rq5tvm9j8.traesite.cn
+- 视频：https://b23.tv/9u5ksaW
+- 摘要：「面向老人认知障碍人群的药品说明书速读与用药辅助」是一款系统/平台，面向什么场景：家里长期服药的老人，药语通是一款面向老人、视障及认知障碍人群的药品说明书速读。公开体验地址：https://37nbaak798rq5tvm9j8.traesite.cn。演示视频：https://b23.tv/9u5ksaW。
+
+### 社会公益 | Golden4 黄金四分钟：把枯燥的 CPR 与 AED 急救步骤做成“拍桌子就能练”的校园急救实战仿真舱（免登录点开即玩）
+
+- 作者：`暴走火车头` · 发布时间：2026-12-05 18:15:58（北京时间） · 回复 0 · 浏览 10
+- 原帖：https://forum.trae.cn/t/topic/609294
+- 体验：https://37nqu34slw4c2ae8s1q.traesite.cn/
+- 视频：https://b23.tv/gFiuo6r
+- 摘要：「Golden4 黄金四分钟」是一款作品。公开体验地址：https://37nqu34slw4c2ae8s1q.traesite.cn/。演示视频：https://b23.tv/gFiuo6r。
+
+### 社会公益｜邻时空——AI 驱动的社区空间与微服务智能匹配平台
+
+- 作者：`u3256130596769808` · 发布时间：2026-12-05 18:15:33（北京时间） · 回复 0 · 浏览 8
+- 原帖：https://forum.trae.cn/t/topic/609289
+- 体验：https://lingshikong-web.onrender.com
+- 视频：https://v.douyin.com/HSZwuoaCKTw/
+- 摘要：「邻时空——AI 驱动的社区空间与微服务智能匹配平台」是一款系统/工作台，面向社区管理者（准入审核，【邻时空】是基于浏览器（兼容手机端）的社区空间与活动智能调度平台。公开体验地址：https://lingshikong-web.onrender.com。演示视频：https://v.douyin.com/HSZwuoaCKTw/。
 
 ### 社会公益2｜食安镜 · 网购食品店铺风险档案
 
@@ -3935,7 +4191,15 @@
 
 ## AI 硬件
 
-共 22 条（同一作品若跨赛道，会在各赛道重复出现）。
+共 23 条（同一作品若跨赛道，会在各赛道重复出现）。
+
+### 大赛作品提交
+
+- 作者：`u3463876008748788` · 发布时间：2026-12-06 02:31:27（北京时间） · 回复 0 · 浏览 4
+- 原帖：https://forum.trae.cn/t/topic/609422
+- 体验：https://html.cafe/xb61c7f63
+- 视频：https://www.bilibili.com/video/BV1y9CczTEfc/
+- 摘要：「大赛作品提交」是一款AI 硬件作品，NEBULAN7是车载中控的「任务续接+权限分级」交互层。公开体验地址：https://html.cafe/xb61c7f63。演示视频：https://www.bilibili.com/video/BV1y9CczTEfc/。
 
 ### AI Audio-Visualizer：纯软件解析的沉浸式音乐律动系统
 
