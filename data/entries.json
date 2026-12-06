@@ -3,10 +3,10 @@
   "official_site": "https://www.trae.cn/ai-creativity",
   "announcement": "https://forum.trae.cn/t/topic/604504",
   "category": "https://forum.trae.cn/c/45-category/45",
-  "collected_at": "2026-12-06 08:07（亚洲/上海）",
+  "collected_at": "2026-12-06 12:49（亚洲/上海）",
   "timezone": "Asia/Shanghai",
-  "listed_topic_count": 528,
-  "entry_count": 522,
+  "listed_topic_count": 530,
+  "entry_count": 524,
   "skipped": [
     {
       "topic_id": 604490,
@@ -34,6 +34,36 @@
     }
   ],
   "entries": [
+    {
+      "topic_id": 609502,
+      "title": "System _Assistant系统助手",
+      "url": "https://forum.trae.cn/t/topic/609502",
+      "author": "u4487578475828731",
+      "tracks": [
+        "学习科研"
+      ],
+      "created_at": "2026-12-06 11:59:15",
+      "replies": 0,
+      "views": 3,
+      "demo_url": "",
+      "video_url": "",
+      "summary": "「System _Assistant系统助手」是一款应用，用来解决核心问题：快捷键老失效的问题。帖内未提供可识别的公开体验地址或演示视频链接。"
+    },
+    {
+      "topic_id": 609491,
+      "title": "用 TRAE 做了个不用注册的 AI 求职工作台：改简历、对岗位、练面试，数据只存本机",
+      "url": "https://forum.trae.cn/t/topic/609491",
+      "author": "u1057068739469707",
+      "tracks": [
+        "校园生活"
+      ],
+      "created_at": "2026-12-06 11:58:54",
+      "replies": 0,
+      "views": 4,
+      "demo_url": "https://qicheng-workbench.netlify.app/",
+      "video_url": "https://www.bilibili.com/video/BV1yPCMz9EhK/",
+      "summary": "「用 TRAE 做了个不用注册的 AI 求职工作台」是一款网站，面向· 核心用户：正在投实习 / 校招的本科生与研究生，用来解决一件事：让每一次投递都知道自己差在哪、该改什么的问题。公开体验地址：https://qicheng-workbench.netlify.app/。演示视频：https://www.bilibili.com/video/BV1yPCMz9EhK/。"
+    },
     {
       "topic_id": 609432,
       "title": "学习科研｜白箱 WhiteBox · 数学建模算法图鉴",
@@ -92,7 +122,7 @@
       "views": 4,
       "demo_url": "https://37ngiq152btlvtdcd1k.traesite.cn/",
       "video_url": "",
-      "summary": "「破绽。你最好的错题本」是一款本地运行的网页原型，把错题复盘做成案件档案，归纳错因和薄弱点，并按遗忘曲线提醒重查。公开体验地址：https://37ngiq152btlvtdcd1k.traesite.cn/。帖内未提供可识别的演示视频链接。"
+      "summary": "「破绽。你最好的错题本」是一款可交互网页原型，高校大一软件学院。公开体验地址：https://37ngiq152btlvtdcd1k.traesite.cn/。帖内未提供可识别的演示视频链接。"
     },
     {
       "topic_id": 609422,
@@ -152,7 +182,7 @@
       "views": 6,
       "demo_url": "https://37nxb1h7dfxjrab7hb8.traesite.cn/",
       "video_url": "",
-      "summary": "「什么！！！上个大学要下这么多软件？？？」是一款微信小程序，用众包方式展示校园里现在的人流、空教室、课程评价和匿名求助，让常用校园信息集中在一处。公开体验地址：https://37nxb1h7dfxjrab7hb8.traesite.cn/。帖内未提供可识别的演示视频链接。"
+      "summary": "「什么！！！上个大学要下这么多软件？？？」是一款小程序，我叫罗成成，广州华夏职业学院影视多媒体技术2024级，至于性格嘛似乎又没等。公开体验地址：https://37nxb1h7dfxjrab7hb8.traesite.cn/。帖内未提供可识别的演示视频链接。"
     },
     {
       "topic_id": 609414,
